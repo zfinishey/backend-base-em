@@ -35,5 +35,14 @@
   },
   "devDependencies": {
     "nodemon": "^3.1.9"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/developercorrea-dev/backend-base-em.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/developercorrea-dev/backend-base-em/issues"
+  },
+  "homepage": "https://github.com/developercorrea-dev/backend-base-em#readme"
 }
